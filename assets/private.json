@@ -1,13 +1,18 @@
 {
-  "title": "Private",
-  "repos": 5,
-  "stars": null,
-  "bytes": 6493237,
-  "languages": {
-    "Python": 5379169,
-    "Vue": 429848,
-    "Shell": 312883,
-    "HTML": 268555,
-    "JavaScript": 69632
-  }
+    "title":  "Private",
+    "repos":  3,
+    "stars":  0,
+    "bytes":  168995573,
+    "languages":  {
+                      "TypeScript":  67937360,
+                      "JavaScript":  22810030,
+                      "Python":  21003527,
+                      "Rust":  14154571,
+                      "Swift":  12763679,
+                      "Kotlin":  11557672,
+                      "HTML":  8504403,
+                      "CSS":  2640044,
+                      "Svelte":  1952488,
+                      "C":  1718675
+                  }
 }
