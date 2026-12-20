@@ -1,14 +1,15 @@
 {
   "title": "Public",
-  "repos": 9,
+  "repos": 10,
   "stars": 17,
-  "bytes": 4680467,
+  "bytes": 6170626,
   "languages": {
-    "Python": 2899507,
+    "Python": 4030017,
     "HTML": 1172456,
+    "JavaScript": 487345,
     "C++": 221200,
-    "JavaScript": 195648,
     "TypeScript": 98074,
+    "CSS": 80497,
     "Shell": 78300
   }
 }
